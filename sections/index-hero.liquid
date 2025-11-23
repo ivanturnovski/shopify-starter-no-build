@@ -3,7 +3,10 @@
   data-section-id="{{ section.id }}"
   class="index-hero index-hero-{{ section.id }}"
 >
-  Index Hero
+  {% for product in section.settings.collection.products %}
+    {{ product.title }}
+    {% render 'atc-button', product: product %}
+  {% endfor %}
 </div>
 
 {% schema %}
@@ -20,6 +23,13 @@
       "id": "title",
       "label": "Title",
       "default": "Index Hero"
+    },
+
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection",
+      "info": "Select a collection to display products in the index hero"
     }
   ],
   "presets": [

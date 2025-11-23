@@ -24,7 +24,6 @@
     {% endif %}
 
     {% render 'theme-breakpoints' %}
-    {{ 'tailwind.output.css' | asset_url | stylesheet_tag }}
 
     <!-- header hook for Shopify plugins -->
     {{ content_for_header }}
@@ -37,15 +36,18 @@
       {% endunless %}
     >
       {% sections 'header-group' %}
+      {% section 'custom-cart-count' %}
 
       <main id="main" role="main">
         {{ content_for_layout }}
       </main>
 
       {% sections 'footer-group' %}
+      {% section 'custom-cart-drawer' %}
     </div>
 
     <!-- webpack bundle -->
-    <script src="{{ 'bundle.js' | asset_url }}" defer="defer"></script>
+
+    <script src="{{ 'custom-cart-drawer.js' | asset_url }}" defer></script>
   </body>
 </html>

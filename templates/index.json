@@ -12,7 +12,8 @@
     "48eafc3d-f91e-48e2-91ea-332407d353ab": {
       "type": "index-hero",
       "settings": {
-        "title": "Index Hero"
+        "title": "Index Hero",
+        "collection": "apparel"
       }
     },
     "theme_blocks_af3PtA": {
@@ -23,14 +24,16 @@
           "static": true,
           "settings": {
             "text": "Theme Blocks Start"
-          }
+          },
+          "blocks": {}
         },
         "html": {
           "type": "html",
           "static": true,
           "settings": {
             "html": ""
-          }
+          },
+          "blocks": {}
         }
       },
       "settings": {}
